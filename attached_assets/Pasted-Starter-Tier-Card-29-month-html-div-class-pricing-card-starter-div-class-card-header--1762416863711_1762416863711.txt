@@ -1,0 +1,199 @@
+Starter Tier Card ($29/month)
+html<div class="pricing-card starter">
+  <div class="card-header">
+    <h3>Starter</h3>
+    <div class="price-display">
+      <span class="currency">$</span>
+      <span class="amount">29</span>
+      <span class="period">/user/month</span>
+    </div>
+    <div class="price-annual" style="display:none;">
+      <span class="original">$348/year</span>
+      <span class="discounted">$290/year</span>
+    </div>
+    <p class="tagline">Prove AI prevents sprint failures</p>
+  </div>
+
+  <div class="value-props">
+    <div class="outcome-metric">
+      <span class="icon">⏱️</span>
+      <span class="text">Save 15+ hours monthly</span>
+    </div>
+    <div class="outcome-metric">
+      <span class="icon">📈</span>
+      <span class="text">Hit 89% completion rates</span>
+    </div>
+    <div class="outcome-metric">
+      <span class="icon">⚠️</span>
+      <span class="text">Prevent failures 2 sprints early</span>
+    </div>
+  </div>
+
+  <div class="capacity-section">
+    <h4>Perfect for Proof of Concept</h4>
+    <ul class="capacity-list">
+      <li><strong>300 AI stories/month</strong> <span class="context">(3x typical need)</span></li>
+      <li><strong>10 sprints/month</strong> <span class="context">(2-3 parallel teams)</span></li>
+      <li><strong>3 active projects</strong> <span class="context">(your core portfolio)</span></li>
+      <li><strong>5 team members</strong> <span class="context">(essential sprint team)</span></li>
+    </ul>
+  </div>
+
+  <div class="intelligence-section">
+    <h4>Failure Prevention Intelligence</h4>
+    <ul class="feature-list">
+      <li class="included">✅ Success pattern analysis (89% optimization)</li>
+      <li class="included">✅ Anti-pattern failure detection</li>
+      <li class="included">✅ Velocity decline warnings</li>
+      <li class="included">✅ Team scaling disaster prevention</li>
+      <li class="included">✅ Quality metrics tracking</li>
+      <li class="not-included">❌ Death spiral prediction</li>
+      <li class="not-included">❌ 6-sprint velocity forecasting</li>
+      <li class="not-included">❌ Technical debt detection</li>
+    </ul>
+  </div>
+
+  <div class="support-section">
+    <h4>Support & Integrations</h4>
+    <ul class="support-list">
+      <li>📧 Priority email support</li>
+      <li>🔗 3 platform integrations</li>
+      <li>📊 Time savings dashboard</li>
+      <li>📈 Basic velocity tracking</li>
+    </ul>
+  </div>
+
+  <div class="social-proof">
+    <quote>"89% completion seemed impossible. We hit 91%."</quote>
+    <cite>- Jennifer, Scrum Master</cite>
+  </div>
+
+  <div class="cta-section">
+    <button class="cta-primary">Start 3-Day Free Trial</button>
+    <p class="guarantee">30-day money-back guarantee</p>
+  </div>
+</div>
+Professional Tier Card ($69/month)
+html<div class="pricing-card professional highlighted">
+  <div class="badge-popular">MOST POPULAR</div>
+  
+  <div class="card-header">
+    <h3>Professional</h3>
+    <div class="price-display">
+      <span class="currency">$</span>
+      <span class="amount">69</span>
+      <span class="period">/user/month</span>
+    </div>
+    <div class="price-annual" style="display:none;">
+      <span class="original">$828/year</span>
+      <span class="discounted">$690/year</span>
+    </div>
+    <p class="tagline">Predict & prevent death spirals with 90% accuracy</p>
+  </div>
+
+  <div class="value-props">
+    <div class="outcome-metric">
+      <span class="icon">💰</span>
+      <span class="text">Replace 2-3 Senior PMs ($450K/year)</span>
+    </div>
+    <div class="outcome-metric">
+      <span class="icon">⚠️</span>
+      <span class="text">Prevent $2M+ disasters</span>
+    </div>
+    <div class="outcome-metric">
+      <span class="icon">🚀</span>
+      <span class="text">Ship 2.3x more with same team</span>
+    </div>
+  </div>
+
+  <div class="capacity-section">
+    <h4>Scale Without Limits</h4>
+    <ul class="capacity-list">
+      <li><strong>Unlimited AI stories</strong> <span class="context">(no throttling ever)</span></li>
+      <li><strong>50 sprints/month</strong> <span class="context">(entire department)</span></li>
+      <li><strong>10 projects</strong> <span class="context">(full roadmap)</span></li>
+      <li><strong>20 team members</strong> <span class="context">(complete product org)</span></li>
+    </ul>
+  </div>
+
+  <div class="intelligence-section">
+    <h4>Predictive Intelligence Suite</h4>
+    <ul class="feature-list">
+      <li class="included">✅ Everything in Starter, plus:</li>
+      <li class="highlight">🔮 Death spiral prediction (>90% accuracy)</li>
+      <li class="highlight">📊 6-sprint velocity forecasting</li>
+      <li class="highlight">💣 Technical debt bomb detection</li>
+      <li class="highlight">👥 Communication breakdown analysis</li>
+      <li class="included">✅ Custom priority frameworks</li>
+      <li class="included">✅ Multi-modal story analysis</li>
+      <li class="included">✅ Quality prediction models</li>
+      <li class="included">✅ Real-time pattern monitoring</li>
+      <li class="included">✅ API access for custom workflows</li>
+    </ul>
+  </div>
+
+  <div class="support-section">
+    <h4>Premium Support & Access</h4>
+    <ul class="support-list">
+      <li>⚡ 4-hour priority support</li>
+      <li>🔗 ALL platform integrations</li>
+      <li>📊 Custom report builder</li>
+      <li>🔌 Full API access</li>
+      <li>📈 Predictive analytics suite</li>
+    </ul>
+  </div>
+
+  <div class="social-proof">
+    <quote>"Death spiral detection saved our Series B"</quote>
+    <cite>- Michael, VP Product</cite>
+  </div>
+
+  <div class="cta-section">
+    <button class="cta-primary pulse">Start 3-Day Free Trial</button>
+    <p class="guarantee">30-day money-back guarantee</p>
+    <p class="urgency">⚡ 127 teams upgraded this week</p>
+  </div>
+</div>
+Enterprise Tier Card
+html<div class="pricing-card enterprise">
+  <div class="card-header">
+    <h3>Enterprise</h3>
+    <div class="price-display">
+      <span class="amount">Custom</span>
+    </div>
+    <p class="tagline">Transform your entire organization</p>
+  </div>
+
+  <div class="value-props">
+    <div class="outcome-metric">
+      <span class="icon">🏢</span>
+      <span class="text">For 50+ person teams</span>
+    </div>
+    <div class="outcome-metric">
+      <span class="icon">🛡️</span>
+      <span class="text">Enterprise security & SLA</span>
+    </div>
+    <div class="outcome-metric">
+      <span class="icon">🤝</span>
+      <span class="text">Dedicated success team</span>
+    </div>
+  </div>
+
+  <div class="enterprise-features">
+    <ul>
+      <li>Everything in Professional, plus:</li>
+      <li>• Unlimited everything</li>
+      <li>• Custom AI model training</li>
+      <li>• SSO/SAML authentication</li>
+      <li>• Dedicated success manager</li>
+      <li>• Custom integrations</li>
+      <li>• SLA guarantees</li>
+      <li>• Priority roadmap input</li>
+    </ul>
+  </div>
+
+  <div class="cta-section">
+    <button class="cta-secondary">Contact Sales</button>
+    <p class="response-time">Response within 2 hours</p>
+  </div>
+</div>

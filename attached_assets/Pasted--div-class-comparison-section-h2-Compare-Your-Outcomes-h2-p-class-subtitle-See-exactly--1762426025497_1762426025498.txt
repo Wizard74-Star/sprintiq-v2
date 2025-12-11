@@ -1,0 +1,160 @@
+<div class="comparison-section">
+  <h2>Compare Your Outcomes</h2>
+  <p class="subtitle">See exactly what you'll achieve with each tier</p>
+  
+  <table class="comparison-table">
+    <thead>
+      <tr>
+        <th>Your Results</th>
+        <th>
+          <div class="tier-header">
+            <span>Starter</span>
+            <span class="price">$29/mo</span>
+          </div>
+        </th>
+        <th class="highlighted">
+          <div class="tier-header">
+            <span class="badge">RECOMMENDED</span>
+            <span>Professional</span>
+            <span class="price">$69/mo</span>
+          </div>
+        </th>
+        <th>
+          <div class="tier-header">
+            <span>Enterprise</span>
+            <span class="price">Custom</span>
+          </div>
+        </th>
+      </tr>
+    </thead>
+    <tbody>
+      <!-- Outcomes Section -->
+      <tr class="section-header">
+        <td colspan="4">📊 Measurable Outcomes</td>
+      </tr>
+      <tr>
+        <td>Sprint Success Rate</td>
+        <td>89%</td>
+        <td class="highlighted">95%+</td>
+        <td>98%+</td>
+      </tr>
+      <tr>
+        <td>Time Saved Monthly</td>
+        <td>15 hours</td>
+        <td class="highlighted">40+ hours</td>
+        <td>100+ hours</td>
+      </tr>
+      <tr>
+        <td>Velocity Improvement</td>
+        <td>25%</td>
+        <td class="highlighted">47%</td>
+        <td>60%+</td>
+      </tr>
+      <tr>
+        <td>Planning Speed</td>
+        <td>5x faster</td>
+        <td class="highlighted">15x faster</td>
+        <td>20x faster</td>
+      </tr>
+      <tr>
+        <td>Monthly Savings</td>
+        <td>$2,400</td>
+        <td class="highlighted">$37,000</td>
+        <td>$100,000+</td>
+      </tr>
+      
+      <!-- Capacity Section -->
+      <tr class="section-header">
+        <td colspan="4">🚀 Capacity & Scale</td>
+      </tr>
+      <tr>
+        <td>AI Stories</td>
+        <td>300/month</td>
+        <td class="highlighted">Unlimited</td>
+        <td>Unlimited</td>
+      </tr>
+      <tr>
+        <td>Concurrent Sprints</td>
+        <td>10</td>
+        <td class="highlighted">50</td>
+        <td>Unlimited</td>
+      </tr>
+      <tr>
+        <td>Active Projects</td>
+        <td>3</td>
+        <td class="highlighted">10</td>
+        <td>Unlimited</td>
+      </tr>
+      <tr>
+        <td>Team Members</td>
+        <td>5</td>
+        <td class="highlighted">20</td>
+        <td>Unlimited</td>
+      </tr>
+      
+      <!-- Intelligence Section -->
+      <tr class="section-header">
+        <td colspan="4">🧠 Predictive Intelligence</td>
+      </tr>
+      <tr>
+        <td>Failure Prevention</td>
+        <td>2 sprints early</td>
+        <td class="highlighted">3 sprints early</td>
+        <td>4+ sprints early</td>
+      </tr>
+      <tr>
+        <td>Death Spiral Detection</td>
+        <td>❌</td>
+        <td class="highlighted">✅ 90% accuracy</td>
+        <td>✅ 95% accuracy</td>
+      </tr>
+      <tr>
+        <td>Velocity Forecasting</td>
+        <td>Basic</td>
+        <td class="highlighted">6 sprints ahead</td>
+        <td>Full year ahead</td>
+      </tr>
+      <tr>
+        <td>Tech Debt Detection</td>
+        <td>❌</td>
+        <td class="highlighted">✅</td>
+        <td>✅ + remediation</td>
+      </tr>
+      <tr>
+        <td>Communication Analysis</td>
+        <td>❌</td>
+        <td class="highlighted">✅</td>
+        <td>✅ + coaching</td>
+      </tr>
+      
+      <!-- Support Section -->
+      <tr class="section-header">
+        <td colspan="4">🤝 Support & Service</td>
+      </tr>
+      <tr>
+        <td>Support Response</td>
+        <td>24 hours</td>
+        <td class="highlighted">4 hours</td>
+        <td>30 minutes</td>
+      </tr>
+      <tr>
+        <td>Integrations</td>
+        <td>3 platforms</td>
+        <td class="highlighted">All platforms</td>
+        <td>Custom + All</td>
+      </tr>
+      <tr>
+        <td>API Access</td>
+        <td>❌</td>
+        <td class="highlighted">✅ Full</td>
+        <td>✅ Priority</td>
+      </tr>
+      <tr>
+        <td>Success Manager</td>
+        <td>❌</td>
+        <td class="highlighted">❌</td>
+        <td>✅ Dedicated</td>
+      </tr>
+    </tbody>
+  </table>
+</div>

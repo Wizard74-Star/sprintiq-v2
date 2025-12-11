@@ -1,0 +1,32 @@
+# SprintiQ - AI Native Agile Planning Platform
+# robots.txt for https://sprintiq.com
+
+User-agent: *
+Allow: /
+
+# Sitemap location
+Sitemap: https://sprintiq.com/sitemap.xml
+
+# Crawl-delay for polite bots
+Crawl-delay: 1
+
+# Allow all pages for indexing
+Allow: /features
+Allow: /pricing
+Allow: /use-cases
+Allow: /contact
+Allow: /about
+Allow: /blog
+Allow: /faq
+
+# Disallow admin or sensitive areas (if any in future)
+# Disallow: /admin/
+# Disallow: /api/
+
+# Allow image crawling
+User-agent: Googlebot-Image
+Allow: /
+
+# Allow media crawling
+User-agent: Mediapartners-Google
+Allow: /
